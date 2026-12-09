@@ -1,0 +1,40 @@
+# Optimize kamikaze algoritması parametreleri (ROS2 düğümü bu değerleri parametre olarak alır)
+camera:
+  image_width: 3840          # 4K şart: 1080p ile simülasyonda başarı %0
+  image_height: 2160
+  hfov_deg: 60.0             # alt sınır 35 m açıklanırsa 50.0 yapın
+  fps: 30
+
+mission:
+  entry_alt: 120.0           # şartname >=100 m; +20 m pay
+  min_dive_start_alt: 105.0
+  dive_angle_deg: 60.0       # plakalar 45° altını kapatır
+  pushover_lead_deg: 7.0     # LOS 53° olunca dalış başlar
+  h_min: 25.0                # ALANDA AÇIKLANACAK alt sınır - mutlaka güncelleyin
+  pullout_margin_m: 6.0
+  t_react_s: 0.25
+  v_abort: 32.0
+  early_exit_px: 150
+  max_attempts: 3
+  retry_dive_step_deg: 4.0
+  retry_vmax_step: 2.0
+
+guidance:
+  n_max: 3.5                 # gövde dayanımına göre doğrulayın
+  v_cruise: 17.0
+  v_dive_max: 22.0           # bunun üstünde hava freni
+  k_bias: 1.0
+  k_img_v: 2.0
+  k_img_h: 1.6
+  blend_time_s: 0.3
+
+capture:
+  strike_margin_x: 0.25      # şartname
+  strike_margin_y: 0.10      # şartname
+  inner_pad: 0.03            # tolerans olmadığı için iç pay
+  min_size_px: 90            # hakemin de okuyabilmesi için
+  min_votes: 2
+  packet_deadline_s: 2.0
+
+control:
+  control_mode: attitude     # attitude | rc_override (ArduPlane GUIDED attitude desteğini SITL'de doğrulayın)

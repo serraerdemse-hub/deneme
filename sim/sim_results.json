@@ -1,0 +1,98 @@
+[
+ {
+  "senaryo": "A GitHub mantığı, plakasız 2x2 QR",
+  "kosu": 200,
+  "basari_%": 0.0,
+  "hatali_paket_%": 41.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 59.0,
+  "ort_deneme": 0.0,
+  "ort_qr_px": 0.0,
+  "min_irtifa_m": 20.5,
+  "ort_sure_s": 0.0
+ },
+ {
+  "senaryo": "B GitHub mantığı, şartname hedefi",
+  "kosu": 200,
+  "basari_%": 0.0,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 100.0,
+  "ort_deneme": 0.0,
+  "ort_qr_px": 0.0,
+  "min_irtifa_m": 20.5,
+  "ort_sure_s": 0.0
+ },
+ {
+  "senaryo": "C Optimize, sakin hava",
+  "kosu": 200,
+  "basari_%": 100.0,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 0.0,
+  "ort_deneme": 1.2,
+  "ort_qr_px": 120.0,
+  "min_irtifa_m": 26.8,
+  "ort_sure_s": 62.2
+ },
+ {
+  "senaryo": "D Optimize, rüzgâr ≤7 m/s + GPS hatası",
+  "kosu": 200,
+  "basari_%": 100.0,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 0.0,
+  "ort_deneme": 1.22,
+  "ort_qr_px": 116.0,
+  "min_irtifa_m": 26.7,
+  "ort_sure_s": 65.8
+ },
+ {
+  "senaryo": "E Optimize, D + 1080p kamera",
+  "kosu": 200,
+  "basari_%": 0.0,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 0.0,
+  "ort_deneme": 0.0,
+  "ort_qr_px": 0.0,
+  "min_irtifa_m": 26.7,
+  "ort_sure_s": 0.0
+ },
+ {
+  "senaryo": "G Optimize, D + alt sınır 35 m",
+  "kosu": 200,
+  "basari_%": 69.5,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 0.0,
+  "ort_deneme": 2.37,
+  "ort_qr_px": 103.0,
+  "min_irtifa_m": 37.2,
+  "ort_sure_s": 125.9
+ },
+ {
+  "senaryo": "H Optimize, G + 50° lens",
+  "kosu": 200,
+  "basari_%": 100.0,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 0.0,
+  "ort_deneme": 1.08,
+  "ort_qr_px": 115.0,
+  "min_irtifa_m": 37.2,
+  "ort_sure_s": 55.0
+ },
+ {
+  "senaryo": "F Optimize, D + hava freni yok",
+  "kosu": 200,
+  "basari_%": 19.0,
+  "hatali_paket_%": 0.0,
+  "carpma_%": 0.0,
+  "taban_ihlali_%": 0.0,
+  "ort_deneme": 2.39,
+  "ort_qr_px": 97.0,
+  "min_irtifa_m": 38.7,
+  "ort_sure_s": 128.1
+ }
+]
