@@ -15,6 +15,34 @@ Ayrıntılı açıklama ve sonuçlar teknik raporda.
 | `ros2/kamikaze_node.py` | MAVROS + ArduPlane ROS2 düğümü |
 | `sim/sim.py` | Monte Carlo simülatörü ve GitHub mantığıyla karşılaştırma |
 | `config.yaml` | Tüm parametreler |
+| `kamikaze_core/coords.py` | Sunucudan gelen enlem/boylam/irtifayı yerel ENU/NED koordinatına çevirme (2. hafta) |
+| `tools/dalis_acisi_analizi.py` | Dalış açısına göre plaka payı, çıkış kaybı ve QR piksel boyutu tablosu (2. hafta) |
+| `tests/` | `pytest` ile çalışan birim testleri |
+
+## 2. hafta eklemeleri
+
+```bash
+pip install numpy pytest
+python3 -m pytest -q tests                                   # tüm testler
+python3 tools/dalis_acisi_analizi.py                         # SIYI A8 mini, 1080p yayın
+python3 tools/dalis_acisi_analizi.py --kamera a8mini-4k --markdown
+python3 tools/dalis_acisi_analizi.py --n-max 3.5 --hiz 18 --h-min 35   # uçuş ekibinin değerleriyle
+```
+
+Koordinat dönüşümü örneği:
+
+```python
+from kamikaze_core.coords import Geodetic, geodetic_to_enu, horizontal_distance_bearing
+hedef = Geodetic(37.9800, 41.8420, 640.0)      # sunucudan gelen hedef
+ucak  = Geodetic(37.9785, 41.8400, 760.0)      # GPS'ten gelen uçak konumu
+e, n, u = geodetic_to_enu(ucak, hedef)         # hedefe göre doğu, kuzey, yukarı (m)
+mesafe, yon = horizontal_distance_bearing(ucak, hedef)
+```
+
+Notlar:
+- `config.yaml` hâlâ ilk rapordaki 4K / 60° kamera varsayımını içeriyor. Analiz aracı SIYI A8 mini
+  değerlerini (yatay 81°, yayın en fazla 1080p) kullanıyor. Kamera kararı netleşince config güncellenecek.
+- Analizdeki `--hiz`, `--n-max`, `--h-min` varsayılanları örnektir; uçuş ekibinin ölçümleriyle değiştirin.
 
 ## Çalıştırma
 
